@@ -1,0 +1,33 @@
+<model>
+    <entity name="site" title="BGS site summary">
+        <attribute name="reference-number" type="xs:string" size="50"/>
+        <attribute name="responsible-body" type="xs:string" size="100"/>
+        <attribute name="easting" type="xs:integer"/>
+        <attribute name="northing" type="xs:integer"/>
+        <attribute name="latitude" type="xs:float"/>
+        <attribute name="longitude" type="xs:float"/>
+        <attribute name="area-ha" unit="hectare" type="xs:float"/>
+        <attribute name="LPA" type="xs:string" size="100"/>
+        <attribute name="NCA" type="xs:string" size="100"/>
+        <attribute name="baseline-area-ha" type="xs:float"/>
+        <attribute name="baseline-hedgerow-km" type="xs:float"/>
+        <attribute name="baseline-watercourse-km" type="xs:float"/>
+        <attribute name="baseline-area-HU" type="xs:float"/>
+        <attribute name="baseline-hedgerow-HU" type="xs:float"/>
+        <attribute name="baseline-watercourse-HU" type="xs:float"/>
+        <attribute name="improvement-area-ha" type="xs:float"/>
+        <attribute name="improvement-hedgerow-km" type="xs:float"/>
+        <attribute name="improvement-watercourse-km" type="xs:float"/>
+        <attribute name="number-allocations" type="xs:integer"/>
+        <attribute name="allocation-area-ha" type="xs:float"/>
+        <attribute name="allocation-hedgerow-km" type="xs:float"/>
+        <attribute name="allocation-watercourse-km" type="xs:float"/>
+        <!--    
+        <attribute name="allocation-area-HU" type="xs:float"> </attribute>
+        <attribute name="allocation-hedgerow-HU" type="xs:float"> </attribute>
+        <attribute name="allocation-watercourse-HU" type="xs:float"> </attribute>
+        -->
+        <source>https://bristoltrees.space/BGS/home.xq?mode=sites&amp;format=xml</source> 
+        
+    </entity>
+</model>
